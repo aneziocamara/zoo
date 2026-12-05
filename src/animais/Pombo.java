@@ -6,16 +6,17 @@ public class Pombo extends Ave {
 
     public Pombo(String nome) {
         super(nome);
-        cartasEnviadas = 10;
     }
 
     public void fazerPruh() {
         System.out.printf("%s arrulhou.\n", getNome());
     }
 
-    public void enviarCarta() {
-        System.out.printf("%s enviou " + cartasEnviadas + " cartas.\n", getNome());
-        cartasEnviadas++;
+    public int enviarCarta() {
+        for (cartasEnviadas = 10; cartasEnviadas < 20; cartasEnviadas++) {
+            System.out.printf("%s enviou " + cartasEnviadas + " cartas.\n", getNome());
+        }
+        return 0;
     }
 
     public int getCartasEnviadas() {
